@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SimuFolio Mini</title>
+<style>
+  :root { --fond:#f4f1ec; --carte:#fff; --encre:#1f2430; --doux:#626877; --trait:#e3ded5; --rouge:#c2410c; --bleu:#2563eb; --vert:#1f8a4c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", system-ui, -apple-system, Roboto, sans-serif; background:var(--fond); color:var(--encre); line-height:1.45; }
+  header { background:var(--rouge); color:#fff; padding:28px 20px 24px; }
+  header .dedans, main, footer .dedans { max-width:1180px; margin:0 auto; }
+  h1 { margin:0 0 8px; font-size:clamp(26px, 5vw, 38px); }
+  header p { margin:0; font-size:17px; max-width:760px; opacity:.95; }
+  #appareil { margin-top:14px; display:inline-block; background:rgba(255,255,255,.18); padding:6px 12px; border-radius:999px; font-size:14px; }
+  main { padding:22px 16px 30px; display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:18px; }
+  .carte { background:var(--carte); border:1px solid var(--trait); border-radius:18px; padding:18px; display:flex; flex-direction:column; gap:12px; }
+  .haut { display:flex; gap:14px; align-items:center; }
+  .logo { width:72px; height:72px; flex:none; border-radius:16px; background:#f7f5f1; display:grid; place-items:center; overflow:hidden; }
+  .logo img { width:100%; height:100%; object-fit:contain; }
+  .logo span { font-size:30px; font-weight:700; color:var(--doux); }
+  h2 { margin:0; font-size:21px; }
+  .ver { font-size:13px; color:var(--doux); }
+  .desc { margin:0; font-size:15px; }
+  .nouv { font-size:14px; background:#f2f7ff; border-left:3px solid var(--bleu); padding:6px 10px; border-radius:6px; }
+  .boutons { display:flex; flex-direction:column; gap:8px; margin-top:auto; }
+  a.bouton { display:flex; align-items:center; justify-content:space-between; gap:10px; text-decoration:none; color:var(--encre); background:#f7f5f1; border:1px solid var(--trait); border-radius:12px; padding:12px 14px; min-height:50px; font-size:16px; font-weight:600; }
+  a.bouton small { font-weight:400; color:var(--doux); font-size:13px; white-space:nowrap; }
+  a.bouton.conseil { background:var(--encre); color:#fff; border-color:var(--encre); }
+  a.bouton.conseil small { color:#d6d9e0; }
+  a.bouton:focus-visible { outline:3px solid var(--bleu); outline-offset:2px; }
+  section.aide { max-width:1180px; margin:0 auto; padding:0 16px 30px; display:grid; gap:10px; }
+  details { background:#fff; border:1px solid var(--trait); border-radius:14px; padding:12px 16px; }
+  summary { cursor:pointer; font-weight:600; font-size:16px; min-height:32px; }
+  details ol { margin:10px 0 4px; padding-left:22px; }
+  footer { border-top:1px solid var(--trait); padding:16px; font-size:13px; color:var(--doux); }
+</style>
+</head>
+<body>
+<header><div class="dedans">
+  <h1>SimuFolio Mini</h1>
+  <p>Dessiner et simuler des schémas électriques sur folio : contacteurs, boutons, moteurs, temporisations. Choisissez votre appareil : Windows, Android, ou directement en ligne (iPhone, iPad, tablette, PC).</p>
+  <span id="appareil"></span>
+</div></header>
+<main id="liste"></main>
+<section class="aide">
+  <details><summary>💻 Windows affiche « Windows a protégé votre ordinateur » ?</summary>
+    <ol><li>Cliquez sur <b>Informations complémentaires</b>.</li><li>Puis sur <b>Exécuter quand même</b>.</li></ol>
+    Ce message apparaît pour les logiciels qui ne sont pas vendus dans un magasin d'applications.</details>
+  <details><summary>📱 Installer sur Android</summary>
+    <ol><li>Touchez le bouton <b>Android</b> de l'appli : le fichier .apk se télécharge.</li><li>Ouvrez-le (notification ou dossier Téléchargements).</li><li>Si Android le demande, autorisez « Installer des applis inconnues » pour ce navigateur, puis touchez <b>Installer</b>.</li></ol>
+    Pour une nouvelle version, faites pareil : l'appli est remplacée et vos données restent.</details>
+  <details><summary>🍎 iPhone et iPad</summary>
+    Touchez <b>Ouvrir en ligne</b>. Pour l'avoir comme une appli : bouton Partager, puis <b>Sur l'écran d'accueil</b>. La version en ligne est toujours la dernière.</details>
+</section>
+<footer><div class="dedans" id="pied">Applis éducatives à but non commercial.</div></footer>
+<script>
+const CATALOGUE = {"page":"appli","titre":"SimuFolio Mini","misAJour":"2026-12-18T12:15:22.512Z","applis":[{"id":"simufolio-mini","nom":"SimuFolio Mini","version":"V1","date":"18/12/2026","description":"Dessiner et simuler des schémas électriques sur folio : contacteurs, boutons, moteurs, temporisations.","nouveautes":"","logo":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+CiAgPHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCIgcng9Ijk2IiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCIgcng9Ijk2IiBmaWxsPSJub25lIiBzdHJva2U9IiNkOWU5ZWIiIHN0cm9rZS13aWR0aD0iMTQiLz4KICA8ZyBzdHJva2U9IiNmMjkxMGQiIHN0cm9rZS13aWR0aD0iMTEiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cmVjdCB4PSIxMzYiIHk9IjUwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjE1MCIgcng9IjEyIiBmaWxsPSIjZmZmNGUyIi8+PHBhdGggZD0iTTEzNiAxNzJIMzc2TTMwMCAxNzJWMjAwIi8+CiAgICA8cGF0aCBkPSJNMTYwIDExMkgyMDRMMjQ2IDg4TTI1MCAxMTJIMjgwIi8+PGNpcmNsZSBjeD0iMzA4IiBjeT0iMTEyIiByPSIyNyIvPjxwYXRoIGQ9Ik0yODkgOTNMMzI3IDEzMU0zMjcgOTNMMjg5IDEzMSIgc3Ryb2tlLXdpZHRoPSI4Ii8+PHBhdGggZD0iTTMzNiAxMTJIMzUyIi8+CiAgPC9nPgogIDx0ZXh0IHg9IjI1NiIgeT0iMzIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ0JhaG5zY2hyaWZ0IFNlbWlCb2xkIENvbmRlbnNlZCcsJ0JhaG5zY2hyaWZ0JywnQXJpYWwgTmFycm93JyxBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxMjQiIGZpbGw9IiMyZjVmYjMiIHRleHRMZW5ndGg9IjQxMiIgbGVuZ3RoQWRqdXN0PSJzcGFjaW5nQW5kR2x5cGhzIj5TaW11Rm9saW88L3RleHQ+CiAgPHRleHQgeD0iMzE2IiB5PSI0MTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInU2Vnb2UgU2NyaXB0JywnQnJ1c2ggU2NyaXB0IE1UJyxjdXJzaXZlIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSI5OCIgZmlsbD0iIzAwNjk3OCIgdHJhbnNmb3JtPSJyb3RhdGUoLTggMzE2IDQwMCkiPm1pbmk8L3RleHQ+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTE2LDQ1MikiPjxyZWN0IHdpZHRoPSI0MCIgaGVpZ2h0PSIxNiIgcng9IjQiIGZpbGw9IiMxMTE4MjciLz48cmVjdCB4PSI0OCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjE2IiByeD0iNCIgZmlsbD0iI2EwNTIyZCIvPjxyZWN0IHg9Ijk2IiB3aWR0aD0iNDAiIGhlaWdodD0iMTYiIHJ4PSI0IiBmaWxsPSIjOWNhM2FmIi8+PHJlY3QgeD0iMTQ0IiB3aWR0aD0iNDAiIGhlaWdodD0iMTYiIHJ4PSI0IiBmaWxsPSIjYTg1NWY3Ii8+PHJlY3QgeD0iMTkyIiB3aWR0aD0iNDAiIGhlaWdodD0iMTYiIHJ4PSI0IiBmaWxsPSIjZWY0NDQ0Ii8+PHJlY3QgeD0iMjQwIiB3aWR0aD0iNDAiIGhlaWdodD0iMTYiIHJ4PSI0IiBmaWxsPSIjM2I4MmY2Ii8+PC9nPgo8L3N2Zz4K","fichiers":{"windows":{"url":"https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-windows.exe","taille":102060440},"android":{"url":"https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-android.apk","taille":1025141},"html":{"url":"app/","taille":444907},"notice":{"url":"https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-notice.pdf","taille":2481251}}}]};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const mo = o => o >= 1e6 ? Math.round(o / 1e6) + ' Mo' : Math.max(1, Math.round(o / 1e3)) + ' Ko';
+const ua = navigator.userAgent;
+const appareil = /android/i.test(ua) ? 'android' : (/iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) ? 'ios' : /windows/i.test(ua) ? 'windows' : 'autre';
+document.getElementById('appareil').textContent = { android: '📱 Vous êtes sur Android', ios: '🍎 Vous êtes sur iPhone / iPad', windows: '💻 Vous êtes sur Windows', autre: 'Choisissez votre appareil ci-dessous' }[appareil];
+const conseil = { android: 'android', ios: 'html', windows: 'windows', autre: '' }[appareil];
+const BOUTONS = [
+  ['windows', '💻 Installer sur Windows', true], ['android', '📱 Installer sur Android', true],
+  ['html', '🌐 Ouvrir en ligne', false], ['notice', '📘 Notice (PDF)', true], ['page', '🔗 Page de l\'appli', false]];
+const L = document.getElementById('liste');
+for (const a of CATALOGUE.applis) {
+  const ordre = BOUTONS.slice().sort((x, y) => (y[0] === conseil) - (x[0] === conseil));
+  const btns = ordre.filter(([k]) => a.fichiers[k]).map(([k, t, telech]) => {
+    const f = a.fichiers[k];
+    return `<a class="bouton${k === conseil ? ' conseil' : ''}" href="${esc(f.url)}"${telech ? ' download' : ' target="_blank" rel="noopener"'}>${t}<small>${k === 'html' ? 'sans installer' : k === 'page' ? 'tout sur cette appli' : mo(f.taille)}</small></a>`;
+  }).join('');
+  const d = document.createElement('article'); d.className = 'carte';
+  d.innerHTML = `<div class="haut"><div class="logo">${a.logo ? `<img src="${esc(a.logo)}" alt="">` : `<span>${esc(a.nom.charAt(0))}</span>`}</div>
+    <div><h2>${esc(a.nom)}</h2><div class="ver">${esc(a.version)} · mise à jour le ${esc(a.date)}</div></div></div>
+    <p class="desc">${esc(a.description)}</p>${a.nouveautes ? `<div class="nouv">Nouveau : ${esc(a.nouveautes)}</div>` : ''}
+    <div class="boutons">${btns}</div>`;
+  L.appendChild(d);
+}
+if (!CATALOGUE.applis.length) L.innerHTML = '<p style="grid-column:1/-1;font-size:18px">Les applis arrivent bientôt.</p>';
+document.getElementById('pied').textContent = 'Applis éducatives à but non commercial · ' + (CATALOGUE.applis.length > 1 ? CATALOGUE.applis.length + ' applis · ' : '') + 'page mise à jour le ' + new Date(CATALOGUE.misAJour).toLocaleDateString('fr-FR');
+</script>
+</body>
+</html>

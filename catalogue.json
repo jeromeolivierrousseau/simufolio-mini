@@ -1,0 +1,34 @@
+{
+  "page": "appli",
+  "titre": "SimuFolio Mini",
+  "misAJour": "2026-12-18T12:15:22.512Z",
+  "applis": [
+    {
+      "id": "simufolio-mini",
+      "nom": "SimuFolio Mini",
+      "version": "V1",
+      "date": "18/12/2026",
+      "description": "Dessiner et simuler des schémas électriques sur folio : contacteurs, boutons, moteurs, temporisations.",
+      "nouveautes": "",
+      "logo": "logo.svg",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-windows.exe",
+          "taille": 102060440
+        },
+        "android": {
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-android.apk",
+          "taille": 1025141
+        },
+        "html": {
+          "url": "app/",
+          "taille": 444907
+        },
+        "notice": {
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-notice.pdf",
+          "taille": 2481251
+        }
+      }
+    }
+  ]
+}
