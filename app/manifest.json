@@ -1,0 +1,16 @@
+{
+  "name": "SimuFolio Mini",
+  "short_name": "SimuFolio Mini",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

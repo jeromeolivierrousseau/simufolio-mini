@@ -1,7 +1,7 @@
 {
   "page": "appli",
   "titre": "SimuFolio Mini",
-  "misAJour": "2026-12-18T13:20:03.685Z",
+  "misAJour": "2026-12-18T18:20:28.277Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -20,9 +20,17 @@
           "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-android.apk",
           "taille": 1025141
         },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-mac.dmg",
+          "taille": 228554884
+        },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-notice.pdf",
           "taille": 2481251
+        },
+        "iphone": {
+          "url": "simufolio-mini.mobileconfig",
+          "taille": 37319
         }
       }
     }
